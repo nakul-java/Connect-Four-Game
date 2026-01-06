@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect Four</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Connect Four</h1>
+    <p class="subtitle">Player vs Player — First to Connect 4 Wins!</p>
+  </header>
+
+  <main>
+    <div class="scoreboard">
+      <div class="score red">Red: <span id="scoreRed">0</span></div>
+      <div class="turn-indicator">
+        Turn: <span id="currentPlayer" class="red">Red</span>
+      </div>
+      <div class="score yellow">Yellow: <span id="scoreYellow">0</span></div>
+    </div>
+
+    <div id="board" class="board"></div>
+
+    <div class="controls">
+      <button id="resetBtn">Reset Game</button>
+    </div>
+
+    <div id="message" class="message hidden"></div>
+  </main>
+
+  <footer>
+    <p>Built with ❤️ — Clean UI, simple logic, and smooth UX</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
